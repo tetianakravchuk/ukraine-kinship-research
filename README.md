@@ -1,8 +1,6 @@
-# ex-USSR Kinship Research
+# Ukraine Kinship Research
 
-![ex-USSR Kinship Research cover](docs/cover.jpg)
-
-Languages: [English](README.md) / [Русский](README.ru.md) / [Беларуская](README.be.md) / [Қазақша](README.kk.md) / [Українська](README.uk.md) / [Polski](README.pl.md) / [Deutsch](README.de.md) / [Română](README.ro.md) / [Eesti](README.et.md) / [Latviešu](README.lv.md) / [Lietuvių](README.lt.md) / [ქართული](README.ka.md) / [Հայերեն](README.hy.md) / [Azərbaycanca](README.az.md) / [Кыргызча](README.ky.md) / [Тоҷикӣ](README.tg.md) / [Türkmençe](README.tk.md) / [O‘zbekcha](README.uz.md) / [日本語](README.ja.md) / [Türkçe](README.tr.md)
+Languages: [English](README.md) / [Українська](README.uk.md)
 
 **An evidence-first genealogy skill for AI agents (Codex, Claude Code and other Agent Skills runtimes).** It turns an agent into a careful family-history researcher for the former USSR, the Soviet Union and the Russian Empire. The agent reads church books and civil records, military, deportation and repression files, and unindexed archive scans. It keeps every find traceable, separates records from interpretation and says plainly what is proven and what is not.
 
@@ -39,7 +37,7 @@ Release history: [changelog](references/changelog.md).
 With Node.js installed, you can use the optional [Skills CLI](https://github.com/vercel-labs/skills):
 
 ```bash
-npx skills add https://github.com/DenisSergeevitch/ex-ussr-kinship-research
+npx skills add https://github.com/tetianakravchuk/ukraine-kinship-research
 ```
 
 The CLI lets you choose your agent and installs into the current project by default; add `-g` for a personal installation across projects. See its documentation for current Node.js requirements.
@@ -48,10 +46,10 @@ Alternatively, clone the repository directly into your agent's skills folder:
 
 ```bash
 # Codex
-git clone https://github.com/DenisSergeevitch/ex-ussr-kinship-research ~/.codex/skills/ex-ussr-kinship-research
+git clone https://github.com/tetianakravchuk/ukraine-kinship-research ~/.codex/skills/ukraine-kinship-research
 
 # Claude Code (personal skills)
-git clone https://github.com/DenisSergeevitch/ex-ussr-kinship-research ~/.claude/skills/ex-ussr-kinship-research
+git clone https://github.com/tetianakravchuk/ukraine-kinship-research ~/.claude/skills/ukraine-kinship-research
 ```
 
 For a single project, put the folder in `.claude/skills/` inside the repository. Most scripts need only Python 3 and the standard library. The optional `scan_montage.py` helper needs Pillow; `build_pdf.py` needs a Chromium-based browser.
@@ -200,10 +198,5 @@ Source-search helpers use Python's standard library and the existing case regist
 
 ## License
 
-[MIT](LICENSE) © 2026 Denis Shiryaev.
+[MIT](LICENSE) © 2026 Tetiana Kravchuk. The original copyright notice is kept in `LICENSE` as the license requires.
 
----
-
-Maintained by Denis Shiryaev ([@DenisSergeevitch](https://github.com/DenisSergeevitch)).
-
-Special thanks to [Viktor](https://tiulp.in/) for the conversations about using Claude for family-history research that helped inspire this skill.

@@ -2,7 +2,7 @@
 
 Use for families in the steppe and forest-steppe of the Southern Urals: Chelyabinsk and Verkhneuralsk districts, the Orenburg Cossack Host (ОКВ), peasants, soldiers and odnodvortsy assigned to it, and Kursk settlers of the 1830s. The route covers the 1739–1740 lists of first fortress settlers through 1917.
 
-Sasha Zakharov, author of [PR #144](https://github.com/DenisSergeevitch/ex-ussr-kinship-research/pull/144), disclosed ownership of «Три сосны» (Three Pines) and its MCP server (sections 3–4). An independent check on 03.11.2026 read Vishnevsky's introduction and imprint, the public site and MCP descriptions and the `tools/list` and `list_sources` responses. It did not establish the accuracy of the historical indexes or verify each scan.
+The author of this entry disclosed ownership of «Три сосны» (Three Pines) and its MCP server (sections 3–4). An independent check on 03.11.2026 read Vishnevsky's introduction and imprint, the public site and MCP descriptions and the `tools/list` and `list_sources` responses. It did not establish the accuracy of the historical indexes or verify each scan.
 
 ## 1. Host and civil jurisdictions
 

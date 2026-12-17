@@ -6,7 +6,7 @@ Open for a twentieth-century urban biography or a gap involving residence, work,
 
 The [St Petersburg archives portal](https://spbarchives.ru/infres) is a route to fonds, inventories and file cards. Search relevant historical employers, institutions, streets and record types. A title hit does not search every name inside a file. Check archive code as well as fond, inventory, file and covering dates: identical numbers can occur at different archives.
 
-Useful candidate series reported in [#494](https://github.com/DenisSergeevitch/ex-ussr-kinship-research/pull/494) include:
+Useful candidate series reported in a user report include:
 
 | Question | Candidate records | Scope to establish |
 |---|---|---|

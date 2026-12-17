@@ -1,10 +1,6 @@
-# ex-USSR Kinship Research
+# Ukraine Kinship Research
 
-> **Ukraine-focused fork** of [DenisSergeevitch/ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research) (MIT), published as `ukraine-kinship-research`. It adds a Ukraine-first guide, a Ukrainian message catalogue and a Ukrainian eval case; see `references/changelog.md`.
-
-![Обкладинка ex-USSR Kinship Research](docs/cover.jpg)
-
-Languages: [English](README.md) / [Русский](README.ru.md) / [Беларуская](README.be.md) / [Қазақша](README.kk.md) / [Українська](README.uk.md) / [Polski](README.pl.md) / [Deutsch](README.de.md) / [Română](README.ro.md) / [Eesti](README.et.md) / [Latviešu](README.lv.md) / [Lietuvių](README.lt.md) / [ქართული](README.ka.md) / [Հայերեն](README.hy.md) / [Azərbaycanca](README.az.md) / [Кыргызча](README.ky.md) / [Тоҷикӣ](README.tg.md) / [Türkmençe](README.tk.md) / [O‘zbekcha](README.uz.md)
+Languages: [English](README.md) / [Українська](README.uk.md)
 
 **Генеалогічна навичка для ШІ-агентів (Codex, Claude Code та інших середовищ Agent Skills), у якій докази стоять на першому місці.** Вона перетворює агента на уважного дослідника сімейної історії колишнього СРСР, Радянського Союзу та Російської імперії. Агент читає церковні книги й записи цивільного стану, військові, депортаційні та репресивні справи, а також неіндексовані архівні скани. Він зберігає походження кожної знахідки, відділяє записи від їх тлумачення й прямо говорить, що доведено, а що ні.
 
@@ -62,7 +58,7 @@ Languages: [English](README.md) / [Русский](README.ru.md) / [Белару
 Якщо встановлено Node.js, можна скористатися необов'язковим [Skills CLI](https://github.com/vercel-labs/skills):
 
 ```bash
-npx skills add https://github.com/DenisSergeevitch/ex-ussr-kinship-research
+npx skills add https://github.com/tetianakravchuk/ukraine-kinship-research
 ```
 
 CLI дозволяє обрати агента й типово встановлює навичку в поточний проєкт; додайте `-g` для особистого встановлення в усіх проєктах. Актуальні вимоги до Node.js наведені в його документації.
@@ -71,10 +67,10 @@ CLI дозволяє обрати агента й типово встановл�
 
 ```bash
 # Codex
-git clone https://github.com/DenisSergeevitch/ex-ussr-kinship-research ~/.codex/skills/ex-ussr-kinship-research
+git clone https://github.com/tetianakravchuk/ukraine-kinship-research ~/.codex/skills/ukraine-kinship-research
 
 # Claude Code (особисті навички)
-git clone https://github.com/DenisSergeevitch/ex-ussr-kinship-research ~/.claude/skills/ex-ussr-kinship-research
+git clone https://github.com/tetianakravchuk/ukraine-kinship-research ~/.claude/skills/ukraine-kinship-research
 ```
 
 Для одного проєкту помістіть папку в `.claude/skills/` усередині репозиторію. Скриптам потрібні лише Python 3 і стандартна бібліотека; `build_pdf.py` також потрібен браузер на основі Chromium.
@@ -161,8 +157,5 @@ tests/                           модульні тести (python3 -m unittes
 
 ## Ліцензія
 
-[MIT](LICENSE) © 2026 Denis Shiryaev.
+[MIT](LICENSE) © 2026 Tetiana Kravchuk. Первинне повідомлення про авторські права збережено в `LICENSE`, як вимагає ліцензія.
 
----
-
-Проєкт супроводжує Denis Shiryaev ([@DenisSergeevitch](https://github.com/DenisSergeevitch)).

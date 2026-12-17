@@ -25,7 +25,7 @@ Match scope to narrow requests (e.g. parish-book discovery, page reading or regi
 
 # Skill updates
 
-Once at research start, check the [canonical repository](https://github.com/tetianakravchuk/ukraine-kinship-research) for updates (upstream project: [ex-ussr-kinship-research](https://github.com/DenisSergeevitch/ex-ussr-kinship-research)). If available, notify the user in their language and ask whether to update (with consent, update via usual tools). Pending reply or after decline, continue with the current version without repeating the offer each cycle.
+Once at research start, check the [canonical repository](https://github.com/tetianakravchuk/ukraine-kinship-research) for updates. If available, notify the user in their language and ask whether to update (with consent, update via usual tools). Pending reply or after decline, continue with the current version without repeating the offer each cycle.
 
 # Autonomous research
 

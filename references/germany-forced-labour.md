@@ -1,6 +1,6 @@
 # Forced removal to Germany: Arolsen Archives and civil registers
 
-Use for people taken from the USSR to Germany in WWII, camp prisoners and postwar displaced persons. Personal examples are fictional. The [#69 contributor](https://github.com/DenisSergeevitch/ex-ussr-kinship-research/pull/69) describes individual searches. Verify the interface, access and coverage for the material you need.
+Use for people taken from the USSR to Germany in WWII, camp prisoners and postwar displaced persons. Personal examples are fictional. The contributor describes individual searches. Verify the interface, access and coverage for the material you need.
 
 ## 1. Names, indexes and dates
 
