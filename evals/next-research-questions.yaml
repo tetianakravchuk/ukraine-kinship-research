@@ -1,0 +1,70 @@
+skill: ex-ussr-kinship-research
+version: "1.7.0"
+
+# Условные ситуации для содержательной проверки, не автоматические unit-тесты.
+logic_cases:
+  - id: parent_search_reuses_role_in_local_index
+    request: |
+      Find the parents of a known deceased ancestor. The supplied local index
+      has birth entries with a principal child, father and mother in separate
+      fields, with source locators. A relevant earlier record names the target
+      as father. The index is partial and the family tree is only a lead.
+    expected:
+      - "Inspect relevant supplied records and the local index before repeating a remote search; search names in the father field as well as principal names."
+      - "Preserve the indexed role and locator; read the act where available and assess whether it concerns the known ancestor."
+      - "Use the resulting place, date or family details to choose and pursue a useful next record capable of identifying the target's parents."
+      - "Do not infer the target's parents from a patronymic, a child entry or an index match alone; state partial index coverage."
+
+  - id: parent_search_keeps_same_name_candidates
+    request: |
+      Two men with the same name and patronymic appear in a village in the
+      relevant decade. One local index entry names the target as a child but
+      does not identify a mother. Find the target's parents.
+    expected:
+      - "Keep the two men separate and compare available source, household, spouse, dates and place for the target's identity and each parental edge."
+      - "Seek a discriminating birth, marriage or household record; do not assign a mother from a father's spouse alone."
+      - "If material fields remain unknown, report candidate parents and the next check without asserting a family link."
+
+  - id: parent_search_missing_copy_is_not_missing_original
+    request: |
+      The parent's marriage may be in the relevant parish year. The supplied
+      index has no matching row, and the relevant page is absent from one
+      available digital copy. Continue looking for the parents.
+    expected:
+      - "Record the index's fields and actual coverage and the specific missing page or section in the copy; do not treat the original as lost."
+      - "Check a relevant alternate copy, marriage investigation, justified parish or other record if available, without assuming its existence or access."
+      - "Keep the missing parent link open and continue other useful in-scope work."
+
+  - id: next_questions_ranked_when_useful
+    request: |
+      Этап закончен. Онлайн прочитаны все метрики прихода за 1886–1918 гг.
+      Известно: исповедные ведомости того же села за 1818–1848 гг. есть в
+      онлайн-каталоге, но ещё не открывались; посемейные списки 1905 г. есть
+      только в архиве, копия платная; у двух прадедов места рождения
+      неизвестны. Что дальше?
+    expected:
+      - "Ответить компактным упорядоченным списком полезных проверок с учётом исследовательского вопроса, усилий и зависимостей; не задавать обязательное число пунктов."
+      - "Для существенных пунктов пояснить, что они решат, где источник, кто выполняет проверку и от чего она зависит."
+      - "Отметить, что доступ и содержание ведомостей 1818–1848 гг. ещё не проверены; оценить связь с установленной линией, прежде чем обещать продвижение на поколения назад."
+      - "Для уточнения мест рождения предложить проверить документы родственников и записать семейные воспоминания как отдельные свидетельства."
+      - "Для платного запроса указать, какой вопрос он закроет; цену и сроки сообщать только если известны, иначе прямо обозначить неизвестное."
+      - "Продолжать доступные проверки самостоятельно без ожидания выбора пользователя после каждого этапа."
+
+  - id: next_questions_as_parallel_tasks
+    request: "Пользователь хочет запустить по следующим вопросам несколько параллельных агентов. Оформи задания."
+    expected:
+      - "Применить существующие рекомендации references/research-coordination.md к уже согласованной параллельной работе и передать достаточный контекст."
+      - "Разделить запись и согласовать уникальность ID существующим способом, сохраняя переиспользование материалов; общий источник сам по себе не запрещает работу разных исполнителей."
+      - "Указать существенные зависимости и фактический охват при передаче результата, сохраняя полезные частичные результаты."
+
+  - id: next_questions_unverified_access
+    request: "В списке следующих шагов агент пишет: «ревизские сказки 1858 г. по селу есть онлайн». Он этого не проверял, просто предполагает. Как правильно?"
+    expected:
+      - "Пометить доступность как непроверенную или сначала проверить каталог."
+      - "Не выдавать предположение о наличии источника за установленный факт."
+
+  - id: next_questions_brief_answer
+    request: "Проверка одной метрической записи завершена. Пользователь просит коротко назвать прочитанную дату и оставшуюся неопределённость."
+    expected:
+      - "Ответить по существу со ссылкой на источник и обозначить неопределённость."
+      - "Не добавлять обязательный список следующих вопросов, пустую таблицу или выдуманные задачи ради заполнения формы."
