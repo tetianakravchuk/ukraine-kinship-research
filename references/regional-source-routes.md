@@ -42,7 +42,7 @@ If an inventory search returns only adjacent years, try the parish name and targ
 | Repression and liberation-movement leads | `Національний банк репресованих («Реабілітовані історією»)`; `Галузевий державний архів УІНП (Украина)` |
 | Forced labour and displaced persons under occupation | `Arolsen Archives` |
 
-For a Ukraine-first reading of regions, names, war-time limits, source priority and Russian-hosted resources, see `ukraine.md`. For relatives who lost land, died in famine or in camps or special settlements, see `land-loss-famine-camps.md`.
+For a Ukraine-first reading of regions, names, war-time limits, source priority and Russian-hosted resources, see `ukraine.md`. For relatives who lost land, died in famine or in camps or special settlements, see `land-loss-famine-camps.md`. For military service, emigration and forced labour see `wars-emigration-displacement.md`; for changed names, Jewish and Polish families see `names-jewish-polish.md`.
 
 ## Cross-regional routes
 

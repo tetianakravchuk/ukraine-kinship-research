@@ -49,6 +49,7 @@ Languages: [English](README.md) / [Українська](README.uk.md)
 - Ресурси, розміщені в Росії (наприклад ОБД «Мемориал»), використовує лише як джерело підказок за потреби, не завантажує туди ваші дані й не вважає їх недоступність доказом відсутності запису.
 - Враховує війну й окупацію: перевіряє стан архіву, шукає копії (FamilySearch, Duck Inspector, інші зберігачі) й не радить звертатися до установ на окупованих територіях.
 - Окремо розглядає Голодомор, репресії й депортації (1944, 1947 «Вісла», 1951 «Захід»), Остарбайтер, а також прізвиська й зміни написань між мовами.
+- Для війн, еміграції, примусової праці, зміни прізвищ, єврейського й польського коріння: [`docs/wars-emigration-names.uk.md`](docs/wars-emigration-names.uk.md) (для агента: `references/wars-emigration-displacement.md`, `references/names-jewish-polish.md`).
 - Для родичів, які втратили землю в 1920–1930-х, померли від голоду, у таборах чи на спецпоселенні, є окремий посібник [`references/land-loss-famine-camps.md`](references/land-loss-famine-camps.md), покроковий опис для людей [`docs/land-loss-famine-camps.uk.md`](docs/land-loss-famine-camps.uk.md) і шаблон таймлайну [`assets/fate-timeline.template.md`](assets/fate-timeline.template.md).
 
 <a id="install"></a>
